@@ -1,0 +1,5 @@
+{
+  "name": "Hide & Seek Replay Visualizer",
+  "description": "An interactive web application to upload and visualize game location and event data on a map with a playback timeline. Upload your location and event NDJSON files to see a replay of the game.",
+  "requestFramePermissions": []
+}
